@@ -18,3 +18,7 @@ Welcome to the weather-test wiki!
 
 
 #### [a page](./(a)-test)
+#### [b page](./[b]-test)
+#### [c page](./@c-page)
+#### [f page](=f-page)
+#### [this page](./test:-this-page)
