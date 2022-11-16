@@ -1,6 +1,9 @@
 Welcome to the weather-test wiki!
 
-[this page](test:-this-page)
+[a page](../(a)-test)
+
+[a page](https://github.com/rozsahegyi/weather-test/wiki/(a)-test)
+
 
 [this page](./test:-this-page)
 
