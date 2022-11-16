@@ -1,19 +1,17 @@
 Welcome to the weather-test wiki!
 
-[a page](../(a)-test)
+[a](./(a)-test)
+[a](../(a)-test)
+[a](https://github.com/rozsahegyi/weather-test/wiki/(a)-test)
 
-[a page](https://github.com/rozsahegyi/weather-test/wiki/(a)-test)
+[b](./[b]-test)
+[b](../[b]-test)
+[b](https://github.com/rozsahegyi/weather-test/wiki/[b]-test)
 
-[b page](../[b]-test)
+[c](./@c-page)
+[c](../@c-page)
+[c](https://github.com/rozsahegyi/weather-test/wiki/@c-page)
 
-[b page](https://github.com/rozsahegyi/weather-test/wiki/[b]-test)
-
-[c page](../@c-page)
-
-[c page](https://github.com/rozsahegyi/weather-test/wiki/@c-page)
-
-[this page](./test:-this-page)
-
-[this page](../wiki/test:-this-page)
-
-[this page](https://github.com/rozsahegyi/weather-test/wiki/test:-this-page)
+[this](./test:-this-page)
+[this](../wiki/test:-this-page)
+[this](https://github.com/rozsahegyi/weather-test/wiki/test:-this-page)
