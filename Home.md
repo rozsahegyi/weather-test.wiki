@@ -12,6 +12,11 @@ Welcome to the weather-test wiki!
 [c](../@c-page)
 [c](https://github.com/rozsahegyi/weather-test/wiki/@c-page)
 
+[f](=f-page)
+[f](./=f-page)
+[f](../=f-page)
+[f](https://github.com/rozsahegyi/weather-test/wiki/=f-page)
+
 [this](./test:-this-page)
 [this](../wiki/test:-this-page)
 [this](https://github.com/rozsahegyi/weather-test/wiki/test:-this-page)
